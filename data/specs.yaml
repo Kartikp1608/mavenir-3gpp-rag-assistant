@@ -1,0 +1,18 @@
+documents:
+  - spec_number: "23.501"
+    title: "System architecture for the 5G System (5GS)"
+    release: "Rel-19"
+    package: "23501-k00.zip"
+    url: "https://www.3gpp.org/ftp/Specs/archive/23_series/23.501/23501-k00.zip"
+
+  - spec_number: "23.502"
+    title: "Procedures for the 5G System (5GS)"
+    release: "Rel-19"
+    package: "23502-k00.zip"
+    url: "https://www.3gpp.org/ftp/Specs/archive/23_series/23.502/23502-k00.zip"
+
+  - spec_number: "23.503"
+    title: "Policy and charging control architecture"
+    release: "Rel-19"
+    package: "23503-k00.zip"
+    url: "https://www.3gpp.org/ftp/Specs/archive/23_series/23.503/23503-k00.zip"

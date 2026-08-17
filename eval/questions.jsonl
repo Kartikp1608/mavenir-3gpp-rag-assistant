@@ -1,0 +1,15 @@
+{"id":"Q001","question":"What is the RM-REGISTERED state?","expected_sections":["5.3.2.2.3"]}
+{"id":"Q002","question":"What is the RM-DEREGISTERED state?","expected_sections":["5.3.2.2.2"]}
+{"id":"Q003","question":"What are the two RM states used in the UE and the AMF?","expected_sections":["5.3.2.2.1"]}
+{"id":"Q004","question":"What actions shall the UE perform while in the RM-REGISTERED state?","expected_sections":["5.3.2.2.3"]}
+{"id":"Q005","question":"What actions does the UE perform in the RM-DEREGISTERED state?","expected_sections":["5.3.2.2.2"]}
+{"id":"Q006","question":"What is the CM-IDLE state?","expected_sections":["5.3.3.2.2"]}
+{"id":"Q007","question":"What is the CM-CONNECTED state?","expected_sections":["5.3.3.2.3"]}
+{"id":"Q008","question":"What is the 5GS Registration Management State model?","expected_sections":["5.3.2.2.4"]}
+{"id":"Q009","question":"What is reachability management?","expected_sections":["5.4.1.1"]}
+{"id":"Q010","question":"When is a UE in RM-REGISTERED state considered reachable by CN paging?","expected_sections":["5.4.1.2"]}
+{"id":"Q011","question":"What is UE radio capability information storage in the AMF?","expected_sections":["5.4.4.1"]}
+{"id":"Q012","question":"What are the registration management states in 5GS?","expected_sections":["5.3.2.2.1","5.3.2.2.2","5.3.2.2.3"]}
+{"id":"Q013","question":"What happens when a UE enters the RM-REGISTERED state?","expected_sections":["5.3.2.2.3"]}
+{"id":"Q014","question":"What happens when a UE is not registered with the network?","expected_sections":["5.3.2.2.2"]}
+{"id":"Q015","question":"What does the AMF do when the UE is RM-REGISTERED?","expected_sections":["5.3.2.2.3"]}

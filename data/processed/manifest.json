@@ -1,0 +1,13 @@
+{
+  "document": {
+    "spec_number": "23.501",
+    "version": "20.0.0",
+    "release": "Rel-20",
+    "publication_date": "2025-12",
+    "title": "System architecture for the 5G System (5GS)",
+    "source": "3GPP",
+    "source_sha256": "337ba3f6e63aee67fa13de674f8928a8e478092461ddc231395e6c6c253e6113"
+  },
+  "sections": 1056,
+  "chunks": 1601
+}
